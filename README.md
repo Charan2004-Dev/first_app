@@ -55,9 +55,8 @@ The main goal of this project is to understand Flutter fundamentals and write cl
 
 📸 Screenshots
 
-Add screenshots of the app UI here
-
-![Home Screen](<img width="1919" height="1076" alt="home" src="https://github.com/user-attachments/assets/9849f532-34b0-49f8-b575-17992ce657dc" />)
+![Home Screen]
+(<img width="1919" height="1076" alt="home" src="https://github.com/user-attachments/assets/9849f532-34b0-49f8-b575-17992ce657dc" />)
 
 
 ## 🚀 Getting Started
@@ -71,5 +70,3 @@ flutter --version
 Run the App
 flutter pub get
 flutter run
-
-<img width="1919" height="1076" alt="home" src="https://github.com/user-attachments/assets/9849f532-34b0-49f8-b575-17992ce657dc" />
