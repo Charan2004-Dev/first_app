@@ -1,35 +1,48 @@
 # First Flutter App 🚀
 
-This is my first Flutter application, built as part of my learning journey in mobile app development.  
-Through this project, I gained hands-on experience with Flutter fundamentals and best practices.
+This is my first Flutter application, created as part of my Flutter learning journey.  
+The main goal of this project is to understand Flutter fundamentals and write clean, reusable, and optimized code.
 
 ---
 
 ## 📘 What I Learned
 
-### 🔹 Stateless Widgets
-- Used when the UI does **not change** after it is built
-- Ideal for static UI components
-- Helps keep the app lightweight and efficient
+### 🔹 Widgets Basics
+- Learned the use cases of **Text**, **Color**, and other basic widgets
+- Understood how widgets help in building UI components
+- Explored how the `build()` method constructs the UI
 
-### 🔹 Stateful Widgets
-- Used when the UI **changes dynamically**
-- Manages mutable state within the widget
-- Enables interactive and responsive user interfaces
+### 🔹 Stateless & Stateful Widgets
+- **Stateless Widgets** for static UI
+- **Stateful Widgets** for dynamic UI changes
+- Used `setState()` to update UI based on user interactions
 
-### 🔹 setState()
-- Used inside Stateful Widgets
-- Updates the UI when data changes
-- Plays a key role in handling user interactions
+### 🔹 Custom Widgets
+- Created **custom widgets** to reuse UI components
+- Improved code readability and reduced duplication
+- Helped in better UI organization
 
 ---
 
-## 🧩 Classes and Functions
+## 🧩 Classes, Functions, and Variables
 
-- Implemented **classes** to structure the app logic
-- Created **reusable functions** to avoid code duplication
-- Improved **code readability and maintainability**
-- Applied basic **optimization techniques** by reusing widgets and methods
+- Used **classes** to structure the application
+- Created and reused **functions** for better optimization
+- Learned how variables can be declared **above the class** and accessed throughout the class
+- Improved performance by reusing logic and widgets
+
+---
+
+## 📚 Libraries and Keys
+
+### 🔹 Flutter Libraries
+- Learned how Flutter libraries are imported and used
+- Understood how libraries simplify development and improve productivity
+
+### 🔹 Keys in Flutter
+- Learned the purpose of **Keys** in Flutter
+- Understood how Keys help Flutter identify widgets efficiently
+- Gained knowledge on why Keys are important when rebuilding widgets
 
 ---
 
@@ -45,6 +58,7 @@ Through this project, I gained hands-on experience with Flutter fundamentals and
 ### Prerequisites
 Make sure Flutter is installed on your system.
 
+```bash
 flutter --version
 
 Run the App
